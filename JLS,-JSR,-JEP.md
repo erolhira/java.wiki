@@ -1,0 +1,39 @@
+
+<DIV style="DIRECTION: ltr"><DIV style="WIDTH: 8.333in; DIRECTION: ltr; MARGIN-LEFT: 0in; MARGIN-TOP: 0in">
+<DIV style="WIDTH: 1.866in; DIRECTION: ltr; MARGIN-LEFT: 0in; MARGIN-TOP: 0in">
+<P lang=tr style='FONT-SIZE: 20pt; FONT-FAMILY: "Calibri Light"; MARGIN: 0in'>JLS, JSR, JEP</P></DIV>
+<DIV style="WIDTH: 2.138in; DIRECTION: ltr; MARGIN-LEFT: 0in; MARGIN-TOP: 0.038in">
+<DIV style="WIDTH: 8.224in; DIRECTION: ltr; MARGIN-LEFT: 0.109in; MARGIN-TOP: 0.43in">
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.265in; MARGIN-TOP: 0in">
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=disc>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">Groups</SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri"> </SPAN>
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">Individuals and organisations with a mutual interest around a broad subject or a specific body of code. Some examples are Security, Networking, Swing, and HotSpot.</SPAN> </LI></UL>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">Projects </SPAN>
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">Efforts to produce a body of code, documentation or other effort. Must be sponsored by at least one group. Recent examples are Project Lambda, Project Jigsaw, and Project Sumatra.</SPAN> </LI></UL>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">JLS (Java Language Specification)</SPAN> 
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">This is a specification for the Java Language. The JLS specifies the syntax for the Java programming language and other rules that say what is or is not a valid Java program. It also specifies what a program means; i.e. what happens when you run a (valid) program.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><A href="https://docs.oracle.com/javase/specs/index.html"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">https://docs.oracle.com/javase/specs/index.html</SPAN></A> </LI></UL>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">JEP (Java Enhancement Proposal)</SPAN> 
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">A JEP is a document that is proposing an enhancement to Java core technology. These are proposals typically for enhancements that are not ready to be specified yet.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">JEPs allow promoting a new specification informally before or in parallel to the JCP, when further exploration is needed. Unlike JSRs, may also contain features that have no specification-level visibility (e.g. new garbage collector or JIT implementation). </SPAN>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">Accepted JEPs</SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri"> become a part of the </SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">JDK roadmap</SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri"> and assigned a version number.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><A href="http://openjdk.java.net/jeps"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">http://openjdk.java.net/jeps</SPAN></A> </LI></UL></LI></UL>
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=disc>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; COLOR: black; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">JSR (Java Specification Request)</SPAN> 
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; COLOR: black; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">A JSR is a document created as part of the Java Community Process (JCP) that is setting the scope for a team of people to develop a new specification.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">The actual specification of the feature happens in this stage, can be either coming through Groups/Projects, JEPs or from individual JCP (Java Community Process) members.</SPAN> </LI></UL>
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">An </SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; FONT-WEIGHT: bold">umbrella JSR</SPAN><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri"> is usually opened for each Java version (Also called a platform JSR), this has yet to happen with Java 9.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><A href="https://jcp.org/en/jsr/all"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">https://jcp.org/en/jsr/all</SPAN></A> </LI></UL></LI></UL>
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=disc>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">The relationship between JEPs, JSRs and specifications</SPAN> 
+<UL style="MARGIN-BOTTOM: 0in; unicode-bidi: embed; DIRECTION: ltr; MARGIN-LEFT: 0.375in; MARGIN-TOP: 0in" type=circle>
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">JEPs propose and develop experimental ideas to the point where they could be specified. Not all JEPs come to fruition.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">JSRs take mature ideas (e.g. resulting from a JEP), and produce a new specification, or modifications to an existing specification. Not all JSRs come to fruition.</SPAN> 
+<LI lang=tr style="MARGIN-BOTTOM: 0px; VERTICAL-ALIGN: middle; MARGIN-TOP: 0px"><SPAN style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri">A specification is a common work product of a JSR. The JLS is an example of a specification. Others include the JVM specification, the Servlet and JSP specifications, the EJB specifications and so on.</SPAN> </LI></UL></LI></UL>
+<P lang=tr style="FONT-SIZE: 11pt; FONT-FAMILY: Calibri; MARGIN: 0in 0in 0in 0.75in">&nbsp;</P></UL></DIV></DIV></DIV>
